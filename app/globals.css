@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap");
+
+:root {
+  /* Light mode */
+  --bg: #fdf4f8;
+  --bg2: #f9eaf2;
+  --card: #ffffff;
+  --border: #f0c0d8;
+  --cream: #2d1020;
+  --cream-muted: rgba(45, 16, 32, 0.6);
+}
+
+.dark {
+  /* Dark mode (existing) */
+  --bg: #150810;
+  --bg2: #1f0d18;
+  --card: #241020;
+  --border: #4a1535;
+  --cream: #FFF5E4;
+  --cream-muted: rgba(255, 245, 228, 0.6);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #150810;
+  color: #FFF5E4;
+  font-family: 'Nunito', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #150810; }
+::-webkit-scrollbar-thumb { background: #FF3D8A; border-radius: 3px; }
